@@ -1,0 +1,33 @@
+% Shows all the figures of output/ in one PDF. After running the experiments:
+%     pdflatex figures.tex
+\documentclass{article}
+\usepackage[margin=15mm]{geometry}
+\usepackage{amsmath,pgfplots}
+\pgfplotsset{compat=1.17}
+% Macros of the paper used in the legends
+\newcommand{\Arh}[1]{\hat{A}_{\mathrm{#1}}}
+\newcommand{\soGN}{soGN}
+\newcommand{\soHMT}{soHMT}
+\newcommand{\cref}[1]{}
+\newcommand{\fig}[1]{\IfFileExists{output/#1.pgf}{\input{output/#1.pgf}}{\fbox{\texttt{\detokenize{#1}} not computed}}}
+\begin{document}
+\centering
+\section*{Bounds on the soSVD singular values (Section 5)}
+\fig{so_SVD_expo} \fig{so_SVD_polynom}
+\section*{Accuracy and stability (Section 6.1)}
+\fig{stability_double_err} \fig{stability_single_err}
+
+\fig{stability_double_diag} \fig{stability_single_diag}
+\clearpage
+\section*{Speed-up over HMT (Section 6.2)}
+\fig{double_pass_speedup_diffr} \fig{single_pass_speedup_diffr}
+\section*{Single-pass SVD (Section 6.3)}
+\fig{svd_accuracy} \fig{svd_time}
+\clearpage
+\section*{Approximation errors (appendix)}
+\fig{same_errors_poly} \fig{same_errors_expo}
+
+\fig{same_errors_poly_single} \fig{same_errors_expo_single}
+\section*{Singular values from soHMT (appendix)}
+\fig{soHMT_svals_polynom} \fig{soHMT_svals_expo}
+\end{document}

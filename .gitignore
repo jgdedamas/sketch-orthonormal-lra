@@ -1,0 +1,8 @@
+# Results computed by the scripts; the reference values are in results/
+/output/
+.DS_Store
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.synctex.gz
