@@ -2,8 +2,8 @@
 
 Julia code for the experiments of the paper
 
-> Jean-Guillaume de Damas, *Randomized low-rank approximation and single-pass SVD with
-> sketch-orthonormal bases*, 2026.
+> Jean-Guillaume de Damas, *From least squares to single-pass SVD: low-rank approximation
+> with sketch-orthonormal bases*, 2026.
 
 It contains short implementations of the methods (soHMT, pHMT, soGN, soSVD) and of the methods they
 are compared with, and one script per experiment, which writes the figures of the paper.

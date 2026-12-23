@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the paper."
-title: "Code for: Randomized low-rank approximation and single-pass SVD with sketch-orthonormal bases"
+title: "Code for: From least squares to single-pass SVD: low-rank approximation with sketch-orthonormal bases"
 type: software
 authors:
   - family-names: "de Damas"
@@ -8,7 +8,7 @@ authors:
 license: MIT
 preferred-citation:
   type: article
-  title: "Randomized low-rank approximation and single-pass SVD with sketch-orthonormal bases"
+  title: "From least squares to single-pass SVD: low-rank approximation with sketch-orthonormal bases"
   authors:
     - family-names: "de Damas"
       given-names: "Jean-Guillaume"
